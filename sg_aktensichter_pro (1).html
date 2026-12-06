@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SG-AktenSichter Pro — Sachverständigen- &amp; Gerichtsakten-Analyse (2.000+ Seiten)</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+      }
+    }
+  };
+</script>
+<style>
+  /* Custom Scrollbars & Mark Highlighting */
+  ::-webkit-scrollbar { width: 7px; height: 7px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.35); border-radius: 9999px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.55); }
+  mark { background-color: #fde047; color: #0f172a; padding: 0 3px; border-radius: 3px; font-weight: 600; }
+</style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.bottom-4{bottom:1rem}.right-4{right:1rem}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-5{margin-bottom:1.25rem}.ml-4{margin-left:1rem}.ml-auto{margin-left:auto}.mt-2{margin-top:0.5rem}.ml-1{margin-left:0.25rem}.mb-1{margin-bottom:0.25rem}.mb-2\.5{margin-bottom:0.625rem}.mt-1\.5{margin-top:0.375rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-screen{height:100vh}.h-2{height:0.5rem}.h-full{height:100%}.h-auto{height:auto}.max-h-60{max-height:15rem}.max-h-72{max-height:18rem}.min-h-\[85px\]{min-height:85px}.w-0{width:0px}.w-2{width:0.5rem}.w-48{width:12rem}.w-60{width:15rem}.w-full{width:100%}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.max-w-full{max-width:100%}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-wrap{white-space:pre-wrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-l-4{border-left-width:4px}.border-dashed{border-style:dashed}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-sky-400\/50{border-color:rgb(56 189 248 / 0.5)}.border-sky-500\/40{border-color:rgb(14 165 233 / 0.4)}.border-sky-500\/50{border-color:rgb(14 165 233 / 0.5)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.border-l-emerald-400{--tw-border-opacity:1;border-left-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/10{background-color:rgb(16 185 129 / 0.1)}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.bg-indigo-700{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.bg-rose-800{--tw-bg-opacity:1;background-color:rgb(159 18 57 / var(--tw-bg-opacity, 1))}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248 / var(--tw-bg-opacity, 1))}.bg-sky-500\/15{background-color:rgb(14 165 233 / 0.15)}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/40{background-color:rgb(15 23 42 / 0.4)}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-slate-900\/60{background-color:rgb(15 23 42 / 0.6)}.bg-slate-900\/70{background-color:rgb(15 23 42 / 0.7)}.bg-slate-900\/80{background-color:rgb(15 23 42 / 0.8)}.bg-slate-900\/95{background-color:rgb(15 23 42 / 0.95)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-sky-500{--tw-gradient-from:#0ea5e9 var(--tw-gradient-from-position);--tw-gradient-to:rgb(14 165 233 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-indigo-500{--tw-gradient-to:#6366f1 var(--tw-gradient-to-position)}.to-indigo-600{--tw-gradient-to:#4f46e5 var(--tw-gradient-to-position)}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-8{padding:2rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.text-center{text-align:center}.font-sans{font-family:Inter, system-ui, sans-serif}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:0.05em}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-150{transition-duration:150ms}.hover\:border-sky-500:hover{--tw-border-opacity:1;border-color:rgb(14 165 233 / var(--tw-border-opacity, 1))}.hover\:border-slate-600:hover{--tw-border-opacity:1;border-color:rgb(71 85 105 / var(--tw-border-opacity, 1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-600:hover{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-500:hover{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800\/70:hover{background-color:rgb(30 41 59 / 0.7)}.focus\:border-sky-500:focus{--tw-border-opacity:1;border-color:rgb(14 165 233 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.disabled\:pointer-events-none:disabled{pointer-events:none}.disabled\:opacity-40:disabled{opacity:0.4}@media (min-width: 640px){.sm\:select-auto{-webkit-user-select:auto;user-select:auto}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:text-base{font-size:1rem;line-height:1.5rem}}@media (min-width: 768px){.md\:inline{display:inline}}@media (min-width: 1024px){.lg\:col-span-3{grid-column:span 3 / span 3}.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}@media (min-width: 1280px){.xl\:inline-flex{display:inline-flex}}</style></head>
+<body class="dark bg-slate-950 text-slate-100 font-sans h-screen flex flex-col overflow-hidden select-none sm:select-auto">
+
+  <!-- Toast / Status Notification Banner (ersetzt alert/confirm) -->
+  <div id="toastBanner" class="fixed bottom-4 right-4 z-50 max-w-md rounded-xl border border-sky-500/40 bg-slate-900/95 px-4 py-3 text-sm text-slate-100 shadow-2xl backdrop-blur transition-all hidden">
+    <div class="flex items-center gap-3">
+      <span id="toastIcon" class="text-lg">🧪</span>
+      <span id="toastMsg" class="font-medium">Demo-Sozialgerichtsakte geladen – alle Funktionen sind sofort aktiv.</span>
+    </div>
+  </div>
+
+  <!-- Top Header -->
+  <header class="bg-slate-900 border-b border-slate-800 px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 shrink-0">
+    <div class="flex items-center gap-3">
+      <div class="bg-gradient-to-br from-sky-500 to-indigo-600 text-white font-extrabold px-2.5 py-1.5 rounded-lg text-xs tracking-wider shadow">
+        SG-AKTE 2000+
+      </div>
+      <div>
+        <h1 class="text-sm sm:text-base font-bold text-slate-100 leading-tight">
+          SG-AktenSichter Pro <span class="hidden md:inline font-normal text-slate-400">— Sachverständigen- &amp; Gerichtsakten-Analyse (2.000+ Seiten)</span>
+        </h1>
+        <p class="text-[11px] text-slate-400">Automatische Strukturierung, Chronologie &amp; Befundsichtung großer Sozialgerichtsakten</p>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2">
+      <span class="hidden xl:inline-flex items-center gap-1.5 text-[11px] bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 px-2.5 py-1 rounded-full font-medium" title="Keine Cloud, kein Upload — Verarbeitung erfolgt vollständig lokal im Arbeitsspeicher Ihres Browsers">
+        🔒 100 % Lokal im Browser / DSGVO-konform
+      </span>
+
+      <label for="pdfInput" class="cursor-pointer inline-flex items-center gap-1.5 bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow transition">
+        📂 PDF-Akte(n) laden
+      </label>
+      <input type="file" id="pdfInput" accept="application/pdf" multiple="" class="hidden">
+
+      <button onclick="loadDemoCase()" class="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 text-xs font-semibold px-3 py-1.5 rounded-lg transition">
+        🧪 Demo-Akte laden
+      </button>
+
+      <button onclick="saveProjectJSON()" id="btnSaveJson" class="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 disabled:opacity-40 disabled:pointer-events-none border border-slate-700 text-slate-100 text-xs font-semibold px-2.5 py-1.5 rounded-lg transition">
+        💾 Projekt speichern (.json)
+      </button>
+
+      <label for="jsonInput" class="cursor-pointer inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 text-xs font-semibold px-2.5 py-1.5 rounded-lg transition">
+        📥 Projekt laden (.json)
+      </label>
+      <input type="file" id="jsonInput" accept="application/json" class="hidden">
+
+      <button onclick="exportExcel()" id="btnExportXlsx" class="inline-flex items-center gap-1.5 bg-emerald-700 hover:bg-emerald-600 disabled:opacity-40 disabled:pointer-events-none text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow transition">
+        📊 Excel-Aktenauszug (.xlsx)
+      </button>
+
+      <button onclick="exportWordHtml()" id="btnExportDoc" class="inline-flex items-center gap-1.5 bg-indigo-700 hover:bg-indigo-600 disabled:opacity-40 disabled:pointer-events-none text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow transition">
+        📄 Gutachten-Anlage (.doc)
+      </button>
+
+      <button onclick="downloadStandaloneApp()" class="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 text-xs font-semibold px-2.5 py-1.5 rounded-lg transition" title="Diese App als eigenständige HTML-Datei für den Offline-Einsatz speichern">
+        ⬇️ App-Datei
+      </button>
+    </div>
+  </header>
+
+  <!-- Progress Bar (for 2,000+ page chunk processing) -->
+  <div id="progressWrap" class="hidden bg-slate-900 border-b border-slate-800 px-4 py-2 flex items-center gap-4 text-xs shrink-0">
+    <span id="progressText" class="text-sky-300 font-medium whitespace-nowrap">Initialisiere PDF-Engine...</span>
+    <div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden">
+      <div id="progressBar" class="h-full w-0 bg-gradient-to-r from-sky-500 to-indigo-500 transition-all duration-150"></div>
+    </div>
+    <span id="progressPct" class="text-slate-300 font-semibold whitespace-nowrap">0 %</span>
+  </div>
+
+  <!-- Case Meta & Live Counters Bar -->
+  <div class="bg-slate-900/70 border-b border-slate-800 px-4 py-2 flex flex-wrap items-center gap-2.5 text-xs shrink-0">
+    <input type="text" id="metaAz" placeholder="Aktenzeichen (z. B. S 14 KR 218/25)" class="bg-slate-950 border border-slate-700 focus:border-sky-500 focus:outline-none text-slate-100 px-2.5 py-1 rounded-lg w-48">
+    <input type="text" id="metaCourt" placeholder="Gericht (z. B. SG Aurich / LSG NSB)" class="bg-slate-950 border border-slate-700 focus:border-sky-500 focus:outline-none text-slate-100 px-2.5 py-1 rounded-lg w-48">
+    <input type="text" id="metaParty" placeholder="Beteiligte / Kläger (optional pseudonymisiert)" class="bg-slate-950 border border-slate-700 focus:border-sky-500 focus:outline-none text-slate-100 px-2.5 py-1 rounded-lg w-60">
+
+    <div class="ml-auto flex flex-wrap items-center gap-4 text-slate-400">
+      <span>Seiten gesamt: <strong id="statPages" class="text-sky-400 font-bold">6</strong></span>
+      <span>Dokumentabschnitte: <strong id="statDocs" class="text-indigo-400 font-bold">6</strong></span>
+      <span>Gutachtenrelevant: <strong id="statRel" class="text-emerald-400 font-bold">2</strong></span>
+      <span>Scan-Seiten: <strong id="statScan" class="text-amber-400 font-bold">0</strong></span>
+    </div>
+  </div>
+
+  <!-- Main 3-Column Workspace -->
+  <main class="flex-1 grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
+
+    <!-- COLUMN 1 (Left): Filter & Aktenstruktur -->
+    <section class="lg:col-span-3 bg-slate-900/40 border-r border-slate-800 flex flex-col overflow-hidden">
+      <div class="px-3.5 py-2.5 bg-slate-900/80 border-b border-slate-800 flex items-center justify-between">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Filter &amp; Aktenstruktur</span>
+        <button onclick="resetFilters()" class="text-[11px] bg-slate-800 hover:bg-slate-700 text-slate-300 px-2 py-0.5 rounded-md border border-slate-700 transition">Reset</button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-3 space-y-4">
+        <!-- Search & Page Jump -->
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Volltext- &amp; Seitenzahl-Suche</label>
+          <input type="text" id="searchInput" oninput="debouncedFilter()" placeholder="Begriff oder Seite (z. B. C-Brace, MDK, S. 412)..." class="w-full bg-slate-950 border border-slate-700 focus:border-sky-500 focus:outline-none text-slate-100 text-xs px-3 py-2 rounded-lg">
+          <div class="flex flex-wrap gap-1.5 mt-2">
+            <button onclick="quickSearch('Beweisbeschluss')" class="text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 px-2 py-1 rounded-md transition">Beweisbeschluss</button>
+            <button onclick="quickSearch('Gutachten')" class="text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 px-2 py-1 rounded-md transition">Gutachten</button>
+            <button onclick="quickSearch('MD')" class="text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 px-2 py-1 rounded-md transition">MD / MDK</button>
+            <button onclick="quickSearch('Verordnung')" class="text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 px-2 py-1 rounded-md transition">Verordnung</button>
+            <button onclick="quickSearch('Widerspruch')" class="text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 px-2 py-1 rounded-md transition">Widerspruch</button>
+          </div>
+        </div>
+
+        <!-- Status Filter -->
+        <div>
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Sichtungsstatus</div>
+          <div class="space-y-1">
+            <div data-status="ALL" onclick="setStatusFilter('ALL', this)" class="status-item active flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border border-transparent text-slate-300">
+              <span>Alle Einträge</span>
+              <span id="cntStatusAll" class="bg-slate-950 text-slate-300 px-2 py-0.5 rounded-full text-[11px]">6</span>
+            </div>
+            <div data-status="RELEVANT" onclick="setStatusFilter('RELEVANT', this)" class="status-item flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer hover:bg-slate-800/70 border border-transparent text-slate-300">
+              <span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Gutachtenrelevant ★</span>
+              <span id="cntStatusRel" class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px]">2</span>
+            </div>
+            <div data-status="UNCHECKED" onclick="setStatusFilter('UNCHECKED', this)" class="status-item flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer hover:bg-slate-800/70 border bg-sky-500/15 border-sky-500/50 text-white font-semibold">
+              <span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-sky-400"></span>Ungesichtet</span>
+              <span id="cntStatusUnchecked" class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px]">4</span>
+            </div>
+            <div data-status="SCAN" onclick="setStatusFilter('SCAN', this)" class="status-item flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer hover:bg-slate-800/70 border border-transparent text-slate-300">
+              <span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-amber-400"></span>Bild-Scan (wenig Text)</span>
+              <span id="cntStatusScan" class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px]">0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Automatic Categories -->
+        <div>
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Automatische Dokumentklassen</div>
+          <div id="categoryList" class="space-y-1"><div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition border-transparent text-slate-300 hover:bg-slate-800/70"><span>Alle Dokumentklassen</span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px]">6</span></div><div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition border-transparent text-slate-300 hover:bg-slate-800/70"><span class="flex items-center gap-2 truncate"><span class="w-2 h-2 rounded-full shrink-0" style="background:#a855f7"></span><span class="truncate">Gericht / Beweisbeschluss</span></span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px] ml-1">1</span></div><div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition border-transparent text-slate-300 hover:bg-slate-800/70"><span class="flex items-center gap-2 truncate"><span class="w-2 h-2 rounded-full shrink-0" style="background:#38bdf8"></span><span class="truncate">Schriftsätze (Kläger / Beklagte)</span></span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px] ml-1">1</span></div><div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition border-transparent text-slate-300 hover:bg-slate-800/70"><span class="flex items-center gap-2 truncate"><span class="w-2 h-2 rounded-full shrink-0" style="background:#f59e0b"></span><span class="truncate">Bescheide &amp; Widerspruchsverfahren</span></span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px] ml-1">1</span></div><div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition bg-sky-500/15 border-sky-500/50 text-white font-semibold"><span class="flex items-center gap-2 truncate"><span class="w-2 h-2 rounded-full shrink-0" style="background:#ef4444"></span><span class="truncate">MD / MDK-Gutachten &amp; Stellungnahmen</span></span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px] ml-1">1</span></div><div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition border-transparent text-slate-300 hover:bg-slate-800/70"><span class="flex items-center gap-2 truncate"><span class="w-2 h-2 rounded-full shrink-0" style="background:#22c55e"></span><span class="truncate">Ärztliche Befunde &amp; Reha-Berichte</span></span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px] ml-1">1</span></div><div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition border-transparent text-slate-300 hover:bg-slate-800/70"><span class="flex items-center gap-2 truncate"><span class="w-2 h-2 rounded-full shrink-0" style="background:#14b8a6"></span><span class="truncate">Verordnungen, KVA &amp; Hilfsmittel-Doku</span></span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px] ml-1">1</span></div><div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition border-transparent text-slate-300 hover:bg-slate-800/70"><span class="flex items-center gap-2 truncate"><span class="w-2 h-2 rounded-full shrink-0" style="background:#94a3b8"></span><span class="truncate">Sonstige Aktenbestandteile / Scans</span></span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px] ml-1">0</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLUMN 2 (Center): Document Index & Page List -->
+    <section class="lg:col-span-5 bg-slate-950 border-r border-slate-800 flex flex-col overflow-hidden">
+      <div class="px-3.5 py-2 bg-slate-900/80 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-1.5">
+          <button id="tabDocs" onclick="switchMode('DOCS')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 border border-slate-700 hover:bg-slate-700 transition">
+            📑 Dokumenten-Index
+          </button>
+          <button id="tabPages" onclick="switchMode('PAGES')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-sky-600 text-white border border-sky-400/50 transition">
+            📃 Einzelseiten (1–2000+)
+          </button>
+        </div>
+
+        <select id="sortSelect" onchange="applyFilters()" class="bg-slate-900 border border-slate-700 text-slate-200 text-xs px-2.5 py-1 rounded-lg focus:outline-none focus:border-sky-500">
+          <option value="PAGE_ASC">Aktenseite ↑</option>
+          <option value="DATE_ASC">Datum chronologisch ↑</option>
+          <option value="DATE_DESC">Datum absteigend ↓</option>
+          <option value="REL_FIRST">Relevante zuerst ★</option>
+        </select>
+      </div>
+
+      <div id="centerList" class="flex-1 overflow-y-auto p-3.5"><div class="rounded-xl border p-3 mb-2.5 cursor-pointer transition border-slate-800 bg-slate-900/80 hover:border-slate-600  ">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+          <span class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-slate-800 text-slate-200" style="border-left:3px solid #ef4444">MD / MDK-Gutachten &amp; Stellungnahmen</span>
+          <span class="text-[11px] text-slate-400">📅 22.05.2025 • <strong class="text-slate-200">Aktenseite 5</strong> • Bl. 89</span>
+        </div>
+        <div class="text-xs text-slate-300 leading-relaxed">Medizinischer Dienst (MD) Sozialmedizinische Stellungnahme vom 22.05.2025 Aus sozialmedizinischer Sicht ist eine konventionelle gesperrte Rahmenorthese ausreichend, um die Gehfähigkeit im Nahbereich sicherzustellen. Ein wesentlicher Gebrauchsvorteil im Alltag </div>
+        
+      </div></div>
+
+      <!-- Pagination Bar -->
+      <div id="paginationBar" class="px-4 py-2 bg-slate-900 border-t border-slate-800 flex items-center justify-between text-xs shrink-0">
+        <button onclick="prevPageBatch()" id="btnPrevBatch" class="bg-slate-800 hover:bg-slate-700 disabled:opacity-40 px-3 py-1 rounded-lg border border-slate-700 font-medium transition" disabled="">← Vorherige</button>
+        <span id="pageBatchInfo" class="text-slate-400 font-medium">Zeige 1–1 von 1 Einträgen</span>
+        <button onclick="nextPageBatch()" id="btnNextBatch" class="bg-slate-800 hover:bg-slate-700 disabled:opacity-40 px-3 py-1 rounded-lg border border-slate-700 font-medium transition" disabled="">Nächste →</button>
+      </div>
+    </section>
+
+    <!-- COLUMN 3 (Right): Aktendetail, Original-Scan & Sachverständigen-Vermerk -->
+    <section class="lg:col-span-4 bg-slate-900/40 flex flex-col overflow-hidden">
+      <div class="px-3.5 py-2.5 bg-slate-900/80 border-b border-slate-800 flex items-center justify-between">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Aktendetail &amp; Sachverständigen-Vermerk</span>
+        <span id="inspectorPageBadge" class="text-xs font-bold text-sky-400">Seite 1 / 6</span>
+      </div>
+
+      <div class="px-3 py-2 bg-slate-900/50 border-b border-slate-800 flex flex-wrap items-center gap-1.5 shrink-0">
+        <button onclick="stepPdfPage(-1)" id="btnSubPrev" disabled="" class="bg-slate-800 hover:bg-slate-700 disabled:opacity-40 text-xs px-2.5 py-1 rounded-lg border border-slate-700 transition">◀ Seite</button>
+        <span id="subPageLabel" class="text-xs font-bold text-slate-300 px-1.5">S. 1 / 6</span>
+        <button onclick="stepPdfPage(1)" id="btnSubNext" class="bg-slate-800 hover:bg-slate-700 disabled:opacity-40 text-xs px-2.5 py-1 rounded-lg border border-slate-700 transition">Seite ▶</button>
+        <button onclick="togglePdfRender()" id="btnRenderPdf" disabled="" class="bg-slate-800 hover:bg-slate-700 disabled:opacity-40 text-xs px-2.5 py-1 rounded-lg border border-slate-700 transition">🖼️ Original-Scan</button>
+        <button onclick="toggleRelevant()" id="btnMarkRel" class="bg-emerald-700 hover:bg-emerald-600 disabled:opacity-40 text-white text-xs font-semibold px-2.5 py-1 rounded-lg transition">★ Relevant</button>
+        <button onclick="toggleIrrelevant()" id="btnMarkIrr" class="bg-rose-800 hover:bg-rose-700 disabled:opacity-40 text-white text-xs font-semibold px-2.5 py-1 rounded-lg transition">✕ Ausblenden</button>
+      </div>
+
+      <div id="inspectorBody" class="flex-1 overflow-y-auto p-3.5">
+    <div class="text-[11px] text-slate-400 mb-2">
+      Datei: <strong class="text-slate-200">Demo_Sozialgerichtsakte_Gesamt.pdf</strong> (PDF-S. 1) • Aktenblatt: <strong class="text-slate-200">1</strong>
+    </div>
+
+    <div id="pdfCanvasWrap" class="hidden bg-slate-950 border border-slate-800 rounded-xl p-2 mb-3 overflow-auto max-h-72 text-center">
+      <canvas id="pdfCanvas" class="max-w-full h-auto mx-auto"></canvas>
+    </div>
+
+    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Extrahierter Seitentext</label>
+    <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 text-xs leading-relaxed whitespace-pre-wrap max-h-60 overflow-y-auto text-slate-200 mb-3">Sozialgericht Aurich
+Beweisbeschluss vom 12.01.2026
+In dem Rechtsstreit wird Beweis erhoben durch Einholung eines schriftlichen orthopädietechnischen Sachverständigengutachtens zu den Beweisfragen 1 bis 4 (Versorgung mit mikroprozessorgesteuerter Beinorthese C-Brace / KAFO).</div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-3">
+      <div>
+        <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Dokumentklasse</label>
+        <select onchange="updatePageMeta(1, 'category', this.value)" class="w-full bg-slate-950 border border-slate-700 text-slate-100 text-xs px-2.5 py-1.5 rounded-lg focus:outline-none focus:border-sky-500"><option value="BEWEIS" selected="">Gericht / Beweisbeschluss</option><option value="SCHRIFTSATZ">Schriftsätze (Kläger / Beklagte)</option><option value="BESCHEID">Bescheide &amp; Widerspruchsverfahren</option><option value="MDK">MD / MDK-Gutachten &amp; Stellungnahmen</option><option value="MEDIZIN">Ärztliche Befunde &amp; Reha-Berichte</option><option value="HILFSMITTEL">Verordnungen, KVA &amp; Hilfsmittel-Doku</option><option value="SONSTIGES">Sonstige Aktenbestandteile / Scans</option></select>
+      </div>
+      <div>
+        <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Datum (TT.MM.JJJJ)</label>
+        <input type="text" value="12.01.2026" placeholder="z. B. 14.08.2025" onchange="updatePageDate(1, this.value)" class="w-full bg-slate-950 border border-slate-700 text-slate-100 text-xs px-2.5 py-1.5 rounded-lg focus:outline-none focus:border-sky-500">
+      </div>
+    </div>
+
+    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Sachverständigen-Vermerk / Befund-Zusammenfassung (für Export)</label>
+    <textarea placeholder="Kernaussage für das Gutachten festhalten (z. B. Verordnungsdatum, Funktionsdefizit, MD-Argumentation)..." oninput="updatePageMeta(1, 'note', this.value)" class="w-full bg-slate-950 border border-slate-700 text-slate-100 text-xs p-2.5 rounded-xl min-h-[85px] focus:outline-none focus:border-sky-500"></textarea>
+  </div>
+    </section>
+
+  </main>
+
+<script>
+// Configure PDF.js Worker
+if (window.pdfjsLib) {
+  pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+}
+
+const CATEGORIES = [
+  { id: 'BEWEIS', name: 'Gericht / Beweisbeschluss', color: '#a855f7', keywords: ['beweisbeschluss', 'sozialgericht', 'landessozialgericht', 'beweisfragen', 'sachverständigen', 'ernennung', 'aktenübersendung', 'verfügung'] },
+  { id: 'SCHRIFTSATZ', name: 'Schriftsätze (Kläger / Beklagte)', color: '#38bdf8', keywords: ['klagebegründung', 'klageschrift', 'schriftsatz', 'rechtsanwalt', 'rechtsanwälte', 'prozessbevollmächtigte', 'stellungnahme der beklagten', 'erwiderung', 'antrag wird gestellt'] },
+  { id: 'BESCHEID', name: 'Bescheide & Widerspruchsverfahren', color: '#f59e0b', keywords: ['widerspruchsbescheid', 'ablehnungsbescheid', 'bescheid vom', 'widerspruch vom', 'widerspruchsausschuss', 'leistungsablehnung', 'genehmigungsfiktion'] },
+  { id: 'MDK', name: 'MD / MDK-Gutachten & Stellungnahmen', color: '#ef4444', keywords: ['medizinischer dienst', 'mdk', 'sozialmedizinische stellungnahme', 'gutachten nach aktenlage', 'hilfsmittelberatung', 'pflegegutachten'] },
+  { id: 'MEDIZIN', name: 'Ärztliche Befunde & Reha-Berichte', color: '#22c55e', keywords: ['arztbrief', 'entlassungsbericht', 'befundbericht', 'diagnose', 'anamnes', 'klinik', 'facharzt', 'orthopädie', 'neurologie', 'rehabilitation', 'epikrise'] },
+  { id: 'HILFSMITTEL', name: 'Verordnungen, KVA & Hilfsmittel-Doku', color: '#14b8a6', keywords: ['kostenvoranschlag', 'hilfsmittelverzeichnis', 'verordnung', 'muster 16', 'sanitätshaus', 'orthese', 'prothese', 'rollstuhl', 'erprobung', 'versorgungsbericht', 'c-brace', 'genium', 'kassenärztliche'] },
+  { id: 'SONSTIGES', name: 'Sonstige Aktenbestandteile / Scans', color: '#94a3b8', keywords: [] }
+];
+
+let state = {
+  pages: [],
+  docs: [],
+  pdfHandles: [],
+  mode: 'DOCS',
+  statusFilter: 'ALL',
+  catFilter: 'ALL',
+  searchQuery: '',
+  filteredItems: [],
+  batchOffset: 0,
+  batchSize: 60,
+  selectedId: null,
+  currentInspectPage: null,
+  showPdfCanvas: false
+};
+
+// Non-blocking Toast Helper
+let toastTimer = null;
+function showToast(msg, icon = 'ℹ️') {
+  const banner = document.getElementById('toastBanner');
+  document.getElementById('toastMsg').textContent = msg;
+  document.getElementById('toastIcon').textContent = icon;
+  banner.classList.remove('hidden');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => banner.classList.add('hidden'), 4000);
+}
+
+// Drag & Drop Setup
+const dz = document.getElementById('dropzone');
+['dragenter', 'dragover'].forEach(ev => dz.addEventListener(ev, e => {
+  e.preventDefault();
+  dz.classList.add('border-sky-400', 'bg-sky-500/10');
+}));
+['dragleave', 'drop'].forEach(ev => dz.addEventListener(ev, e => {
+  e.preventDefault();
+  dz.classList.remove('border-sky-400', 'bg-sky-500/10');
+}));
+dz.addEventListener('drop', e => {
+  if (e.dataTransfer.files.length) handleFiles(e.dataTransfer.files);
+});
+document.getElementById('pdfInput').addEventListener('change', e => {
+  if (e.target.files.length) handleFiles(e.target.files);
+});
+document.getElementById('jsonInput').addEventListener('change', loadProjectJSON);
+
+// Chunk-based Asynchronous PDF Processing (25 pages/chunk for 2,000+ pages)
+async function handleFiles(fileList) {
+  const files = Array.from(fileList).filter(f => f.type === 'application/pdf' || f.name.toLowerCase().endsWith('.pdf'));
+  if (!files.length) {
+    showToast('Bitte wählen Sie mindestens eine gültige PDF-Datei aus.', '⚠️');
+    return;
+  }
+
+  state.pages = [];
+  state.docs = [];
+  state.pdfHandles = [];
+  state.selectedId = null;
+
+  const pWrap = document.getElementById('progressWrap');
+  const pText = document.getElementById('progressText');
+  const pBar = document.getElementById('progressBar');
+  const pPct = document.getElementById('progressPct');
+  pWrap.classList.remove('hidden');
+
+  let globalPageCounter = 0;
+
+  try {
+    for (let fIdx = 0; fIdx < files.length; fIdx++) {
+      const file = files[fIdx];
+      pText.textContent = `Lade Band ${fIdx + 1}/${files.length}: ${file.name}...`;
+      const arrayBuffer = await file.arrayBuffer();
+      const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+      state.pdfHandles.push({ name: file.name, pdf });
+
+      const total = pdf.numPages;
+      const CHUNK = 25;
+      for (let start = 1; start <= total; start += CHUNK) {
+        const end = Math.min(start + CHUNK - 1, total);
+        const promises = [];
+        for (let p = start; p <= end; p++) {
+          promises.push(extractSinglePage(pdf, p, fIdx, file.name));
+        }
+        const results = await Promise.all(promises);
+        for (const item of results) {
+          globalPageCounter++;
+          item.globalPage = globalPageCounter;
+          state.pages.push(item);
+        }
+        const pct = Math.round((end / total) * 100);
+        pBar.style.width = pct + '%';
+        pPct.textContent = `${pct} % (${end} / ${total} S.)`;
+        pText.textContent = `Analysiere & klassifiziere ${file.name}...`;
+        await new Promise(r => setTimeout(r, 0));
+      }
+    }
+
+    pText.textContent = 'Erstelle logische Dokumentenstruktur & Chronologie...';
+    await new Promise(r => setTimeout(r, 10));
+    buildLogicalDocuments();
+    pWrap.classList.add('hidden');
+
+    enableExports();
+    updateStatsAndSidebar();
+    applyFilters();
+    showToast(`${state.pages.length} Seiten in ${state.docs.length} Dokumentabschnitte gegliedert.`, '✅');
+  } catch (err) {
+    pWrap.classList.add('hidden');
+    showToast('Fehler beim Einlesen der PDF-Datei: ' + err.message, '❌');
+  }
+}
+
+async function extractSinglePage(pdf, localPage, pdfDocIndex, fileName) {
+  const page = await pdf.getPage(localPage);
+  const content = await page.getTextContent();
+  const strings = content.items.map(it => it.str);
+  const rawText = strings.join(' ').replace(/\s+/g, ' ').trim();
+  const linesText = buildReadableLines(content.items);
+
+  const dateInfo = extractDate(rawText);
+  const leafNo = extractLeafNumber(rawText);
+  const cat = classifyText(rawText);
+  const isScan = rawText.length < 45;
+
+  return {
+    globalPage: 0,
+    fileName,
+    localPage,
+    pdfDocIndex,
+    text: linesText || rawText,
+    rawText,
+    charCount: rawText.length,
+    isScan,
+    dateStr: dateInfo.display,
+    dateSort: dateInfo.sortKey,
+    leafNo,
+    category: cat,
+    status: 'UNCHECKED',
+    note: ''
+  };
+}
+
+function buildReadableLines(items) {
+  if (!items || !items.length) return '';
+  let out = '';
+  let lastY = null;
+  for (const item of items) {
+    const y = item.transform ? Math.round(item.transform[5]) : null;
+    if (lastY !== null && y !== null && Math.abs(y - lastY) > 6) {
+      out += '\n';
+    } else if (out && !out.endsWith(' ') && !out.endsWith('\n')) {
+      out += ' ';
+    }
+    out += item.str;
+    lastY = y;
+  }
+  return out.trim();
+}
+
+function extractDate(text) {
+  const head = text.slice(0, 950);
+  const m1 = head.match(/\b(0?[1-9]|[12][0-9]|3[01])\.(0?[1-9]|1[0-2])\.(19\d{2}|20\d{2})\b/);
+  if (m1) {
+    const d = m1[1].padStart(2, '0');
+    const m = m1[2].padStart(2, '0');
+    const y = m1[3];
+    return { display: `${d}.${m}.${y}`, sortKey: `${y}-${m}-${d}` };
+  }
+  return { display: '', sortKey: '9999-99-99' };
+}
+
+function extractLeafNumber(text) {
+  const head = text.slice(0, 350);
+  const m = head.match(/\b(?:Bl\.|Blatt|GA)\s*(\d{1,4}(?:\s*[a-zA-Z])?)\b/i);
+  return m ? m[1] : '';
+}
+
+function classifyText(text) {
+  if (!text || text.length < 45) return 'SONSTIGES';
+  const low = text.toLowerCase();
+  let bestCat = 'SONSTIGES';
+  let bestScore = 0;
+  for (const c of CATEGORIES) {
+    if (!c.keywords.length) continue;
+    let score = 0;
+    for (const kw of c.keywords) {
+      if (low.includes(kw)) score += (kw.length > 10 ? 2 : 1);
+    }
+    if (score > bestScore) {
+      bestScore = score;
+      bestCat = c.id;
+    }
+  }
+  return bestCat;
+}
+
+function isNewDocumentBoundary(prevPage, currPage) {
+  if (!prevPage) return true;
+  if (prevPage.fileName !== currPage.fileName) return true;
+  const head = currPage.rawText.slice(0, 350);
+  if (/\b(beweisbeschluss|widerspruchsbescheid|ablehnungsbescheid|bescheid vom|arztbrief|entlassungsbericht|befundbericht|kostenvoranschlag|gutachten|klageschrift|klagebegründung|sozialgericht|landessozialgericht)\b/i.test(head)) {
+    return true;
+  }
+  if (/\bseite\s+1\s*(?:von|\/)\s*\d+/i.test(head)) return true;
+  if (currPage.dateStr && currPage.dateStr !== prevPage.dateStr && currPage.category !== prevPage.category) {
+    return true;
+  }
+  return false;
+}
+
+function buildLogicalDocuments() {
+  const docs = [];
+  let current = null;
+
+  for (let i = 0; i < state.pages.length; i++) {
+    const p = state.pages[i];
+    const prev = i > 0 ? state.pages[i - 1] : null;
+    if (!current || isNewDocumentBoundary(prev, p) || (p.globalPage - current.startPage >= 35)) {
+      if (current) finalizeDoc(current);
+      current = {
+        id: 'DOC_' + (docs.length + 1),
+        docIndex: docs.length + 1,
+        startPage: p.globalPage,
+        endPage: p.globalPage,
+        pageNumbers: [p.globalPage],
+        fileName: p.fileName,
+        category: p.category,
+        dateStr: p.dateStr,
+        dateSort: p.dateSort,
+        leafStart: p.leafNo,
+        title: deriveDocTitle(p),
+        snippet: p.rawText.slice(0, 220),
+        status: p.status,
+        note: p.note
+      };
+      docs.push(current);
+    } else {
+      current.endPage = p.globalPage;
+      current.pageNumbers.push(p.globalPage);
+      if (!current.dateStr && p.dateStr) {
+        current.dateStr = p.dateStr;
+        current.dateSort = p.dateSort;
+      }
+      if (current.category === 'SONSTIGES' && p.category !== 'SONSTIGES') {
+        current.category = p.category;
+      }
+    }
+  }
+  if (current) finalizeDoc(current);
+  state.docs = docs;
+}
+
+function finalizeDoc(doc) {
+  const pages = doc.pageNumbers.map(n => state.pages[n - 1]);
+  if (pages.some(p => p.status === 'RELEVANT')) doc.status = 'RELEVANT';
+  else if (pages.every(p => p.status === 'IRRELEVANT')) doc.status = 'IRRELEVANT';
+  else doc.status = 'UNCHECKED';
+  doc.note = pages.map(p => p.note).filter(Boolean).join(' | ');
+  doc.hasScan = pages.some(p => p.isScan);
+}
+
+function deriveDocTitle(p) {
+  if (p.isScan) return `Bild-Scan / Anlage (Seite ${p.globalPage})`;
+  const lines = p.text.split('\n').map(l => l.trim()).filter(l => l.length > 4 && l.length < 95);
+  for (const l of lines.slice(0, 6)) {
+    if (!/^(seite|bl\.|blatt|\d+)$/i.test(l)) return l;
+  }
+  return p.rawText.slice(0, 75) + (p.rawText.length > 75 ? '…' : '');
+}
+
+function updateStatsAndSidebar() {
+  document.getElementById('statPages').textContent = state.pages.length;
+  document.getElementById('statDocs').textContent = state.docs.length;
+  document.getElementById('statRel').textContent = state.pages.filter(p => p.status === 'RELEVANT').length;
+  document.getElementById('statScan').textContent = state.pages.filter(p => p.isScan).length;
+
+  const source = state.mode === 'DOCS' ? state.docs : state.pages;
+  document.getElementById('cntStatusAll').textContent = source.length;
+  document.getElementById('cntStatusRel').textContent = source.filter(x => x.status === 'RELEVANT').length;
+  document.getElementById('cntStatusUnchecked').textContent = source.filter(x => x.status === 'UNCHECKED').length;
+  document.getElementById('cntStatusScan').textContent = source.filter(x => x.isScan || x.hasScan).length;
+
+  const catList = document.getElementById('categoryList');
+  catList.innerHTML = '';
+
+  const allActive = state.catFilter === 'ALL';
+  const allDiv = document.createElement('div');
+  allDiv.className = `flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition ${allActive ? 'bg-sky-500/15 border-sky-500/50 text-white font-semibold' : 'border-transparent text-slate-300 hover:bg-slate-800/70'}`;
+  allDiv.innerHTML = `<span>Alle Dokumentklassen</span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px]">${source.length}</span>`;
+  allDiv.onclick = () => { state.catFilter = 'ALL'; updateStatsAndSidebar(); applyFilters(); };
+  catList.appendChild(allDiv);
+
+  for (const c of CATEGORIES) {
+    const cnt = source.filter(x => x.category === c.id).length;
+    const isAct = state.catFilter === c.id;
+    const div = document.createElement('div');
+    div.className = `flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs cursor-pointer border transition ${isAct ? 'bg-sky-500/15 border-sky-500/50 text-white font-semibold' : 'border-transparent text-slate-300 hover:bg-slate-800/70'}`;
+    div.innerHTML = `<span class="flex items-center gap-2 truncate"><span class="w-2 h-2 rounded-full shrink-0" style="background:${c.color}"></span><span class="truncate">${c.name}</span></span><span class="bg-slate-950 text-slate-400 px-2 py-0.5 rounded-full text-[11px] ml-1">${cnt}</span>`;
+    div.onclick = () => { state.catFilter = c.id; updateStatsAndSidebar(); applyFilters(); };
+    catList.appendChild(div);
+  }
+}
+
+let filterTimer = null;
+function debouncedFilter() {
+  clearTimeout(filterTimer);
+  filterTimer = setTimeout(() => {
+    state.searchQuery = document.getElementById('searchInput').value.trim();
+    applyFilters();
+  }, 180);
+}
+
+function quickSearch(term) {
+  document.getElementById('searchInput').value = term;
+  state.searchQuery = term;
+  applyFilters();
+}
+
+function setStatusFilter(st, el) {
+  state.statusFilter = st;
+  document.querySelectorAll('.status-item').forEach(n => {
+    n.classList.remove('bg-sky-500/15', 'border-sky-500/50', 'text-white', 'font-semibold');
+    n.classList.add('border-transparent', 'text-slate-300');
+  });
+  if (el) {
+    el.classList.remove('border-transparent', 'text-slate-300');
+    el.classList.add('bg-sky-500/15', 'border-sky-500/50', 'text-white', 'font-semibold');
+  }
+  applyFilters();
+}
+
+function resetFilters() {
+  state.statusFilter = 'ALL';
+  state.catFilter = 'ALL';
+  state.searchQuery = '';
+  document.getElementById('searchInput').value = '';
+  setStatusFilter('ALL', document.querySelector('[data-status="ALL"]'));
+  updateStatsAndSidebar();
+  applyFilters();
+}
+
+function switchMode(m) {
+  state.mode = m;
+  const tabDocs = document.getElementById('tabDocs');
+  const tabPages = document.getElementById('tabPages');
+  if (m === 'DOCS') {
+    tabDocs.className = 'px-2.5 py-1 rounded-lg text-xs font-semibold bg-sky-600 text-white border border-sky-400/50 transition';
+    tabPages.className = 'px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 border border-slate-700 hover:bg-slate-700 transition';
+  } else {
+    tabPages.className = 'px-2.5 py-1 rounded-lg text-xs font-semibold bg-sky-600 text-white border border-sky-400/50 transition';
+    tabDocs.className = 'px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 border border-slate-700 hover:bg-slate-700 transition';
+  }
+  updateStatsAndSidebar();
+  applyFilters();
+}
+
+function applyFilters() {
+  if (!state.pages.length) return;
+  const q = state.searchQuery.toLowerCase();
+  const sort = document.getElementById('sortSelect').value;
+
+  const pageNumMatch = q.match(/^(?:s\.?\s*|seite\s*)?(\d{1,4})$/);
+  const targetPageNum = pageNumMatch ? parseInt(pageNumMatch[1], 10) : null;
+
+  let list = state.mode === 'DOCS' ? [...state.docs] : [...state.pages];
+
+  list = list.filter(item => {
+    if (state.catFilter !== 'ALL' && item.category !== state.catFilter) return false;
+    if (state.statusFilter === 'RELEVANT' && item.status !== 'RELEVANT') return false;
+    if (state.statusFilter === 'UNCHECKED' && item.status !== 'UNCHECKED') return false;
+    if (state.statusFilter === 'SCAN' && !(item.isScan || item.hasScan)) return false;
+
+    if (q) {
+      if (targetPageNum) {
+        if (state.mode === 'DOCS') {
+          if (targetPageNum >= item.startPage && targetPageNum <= item.endPage) return true;
+        } else {
+          if (item.globalPage === targetPageNum) return true;
+        }
+      }
+      if (state.mode === 'DOCS') {
+        const anyMatch = item.pageNumbers.some(pNum => {
+          const pg = state.pages[pNum - 1];
+          return pg.rawText.toLowerCase().includes(q) || (pg.note && pg.note.toLowerCase().includes(q));
+        });
+        if (!anyMatch && !item.title.toLowerCase().includes(q)) return false;
+      } else {
+        const hay = (item.rawText + ' ' + item.note + ' ' + item.leafNo).toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+    }
+    return true;
+  });
+
+  list.sort((a, b) => {
+    if (sort === 'DATE_ASC') return (a.dateSort || '9999').localeCompare(b.dateSort || '9999');
+    if (sort === 'DATE_DESC') return (b.dateSort || '0000').localeCompare(a.dateSort || '0000');
+    if (sort === 'REL_FIRST') {
+      const rA = a.status === 'RELEVANT' ? 0 : 1;
+      const rB = b.status === 'RELEVANT' ? 0 : 1;
+      if (rA !== rB) return rA - rB;
+    }
+    return (a.startPage || a.globalPage) - (b.startPage || b.globalPage);
+  });
+
+  state.filteredItems = list;
+  state.batchOffset = 0;
+  renderCenterList();
+}
+
+function renderCenterList() {
+  const container = document.getElementById('centerList');
+  const pBar = document.getElementById('paginationBar');
+
+  if (!state.filteredItems.length) {
+    container.innerHTML = `<div class="border border-slate-800 rounded-2xl p-8 text-center bg-slate-900/50 my-6"><h2 class="text-sm font-bold text-slate-200 mb-1">Keine Treffer für den aktuellen Filter</h2><p class="text-xs text-slate-400">Passen Sie Suchbegriff oder Filterkriterien in der linken Spalte an.</p></div>`;
+    pBar.classList.add('hidden');
+    return;
+  }
+
+  pBar.classList.remove('hidden');
+  const slice = state.filteredItems.slice(state.batchOffset, state.batchOffset + state.batchSize);
+  document.getElementById('pageBatchInfo').textContent =
+    `Zeige ${state.batchOffset + 1}–${state.batchOffset + slice.length} von ${state.filteredItems.length} Einträgen`;
+  document.getElementById('btnPrevBatch').disabled = state.batchOffset === 0;
+  document.getElementById('btnNextBatch').disabled = state.batchOffset + state.batchSize >= state.filteredItems.length;
+
+  container.innerHTML = '';
+  const q = state.searchQuery;
+
+  for (const item of slice) {
+    const catObj = CATEGORIES.find(c => c.id === item.category) || CATEGORIES[CATEGORIES.length - 1];
+    const itemId = state.mode === 'DOCS' ? item.id : 'PAGE_' + item.globalPage;
+    const isSel = state.selectedId === itemId;
+    const isRel = item.status === 'RELEVANT';
+    const isIrr = item.status === 'IRRELEVANT';
+
+    const card = document.createElement('div');
+    card.className = `rounded-xl border p-3 mb-2.5 cursor-pointer transition ${
+      isSel ? 'border-sky-400 bg-slate-800/90 ring-1 ring-sky-400' : 'border-slate-800 bg-slate-900/80 hover:border-slate-600'
+    } ${isRel ? 'border-l-4 border-l-emerald-400' : ''} ${isIrr ? 'opacity-50' : ''}`;
+
+    if (state.mode === 'DOCS') {
+      const pageSpan = item.startPage === item.endPage ? `S. ${item.startPage}` : `S. ${item.startPage}–${item.endPage} (${item.pageNumbers.length} S.)`;
+      const leafBadge = item.leafStart ? ` • Bl. ${escapeHtml(item.leafStart)}` : '';
+      const dateBadge = item.dateStr ? `📅 ${item.dateStr}` : 'Datum o.A.';
+      const noteHtml = item.note ? `<div class="inline-block text-[11px] bg-sky-500/15 text-sky-300 px-2 py-0.5 rounded-md mt-1.5 mr-1">📝 ${escapeHtml(item.note)}</div>` : '';
+      const scanHtml = item.hasScan ? `<div class="inline-block text-[11px] bg-amber-500/15 text-amber-300 px-2 py-0.5 rounded-md mt-1.5">🖼️ Enthält Scan-Seiten</div>` : '';
+
+      card.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+          <span class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-slate-800 text-slate-200" style="border-left:3px solid ${catObj.color}">${catObj.name}</span>
+          <span class="text-[11px] text-slate-400">${dateBadge} | <strong class="text-slate-200">${pageSpan}</strong>${leafBadge}</span>
+        </div>
+        <div class="text-xs sm:text-sm font-bold text-white mb-1">${highlightText(item.title, q)}</div>
+        <div class="text-xs text-slate-300 leading-relaxed line-clamp-3">${highlightText(item.snippet, q)}…</div>
+        ${noteHtml}${scanHtml}
+      `;
+      card.onclick = () => selectItem(itemId, item.startPage);
+    } else {
+      const dateBadge = item.dateStr ? `📅 ${item.dateStr} • ` : '';
+      const leafBadge = item.leafNo ? ` • Bl. ${escapeHtml(item.leafNo)}` : '';
+      const scanBadge = item.isScan ? ` • ⚠️ Bild-Scan` : '';
+      card.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+          <span class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-slate-800 text-slate-200" style="border-left:3px solid ${catObj.color}">${catObj.name}</span>
+          <span class="text-[11px] text-slate-400">${dateBadge}<strong class="text-slate-200">Aktenseite ${item.globalPage}</strong>${leafBadge}${scanBadge}</span>
+        </div>
+        <div class="text-xs text-slate-300 leading-relaxed">${highlightText(item.rawText.slice(0, 260) || '[Bild-Scan ohne eingebetteten OCR-Text]', q)}</div>
+        ${item.note ? `<div class="inline-block text-[11px] bg-sky-500/15 text-sky-300 px-2 py-0.5 rounded-md mt-1.5">📝 ${escapeHtml(item.note)}</div>` : ''}
+      `;
+      card.onclick = () => selectItem(itemId, item.globalPage);
+    }
+    container.appendChild(card);
+  }
+}
+
+function prevPageBatch() {
+  state.batchOffset = Math.max(0, state.batchOffset - state.batchSize);
+  renderCenterList();
+  document.getElementById('centerList').scrollTop = 0;
+}
+
+function nextPageBatch() {
+  if (state.batchOffset + state.batchSize < state.filteredItems.length) {
+    state.batchOffset += state.batchSize;
+    renderCenterList();
+    document.getElementById('centerList').scrollTop = 0;
+  }
+}
+
+function selectItem(itemId, pageNum) {
+  state.selectedId = itemId;
+  state.currentInspectPage = pageNum;
+  renderCenterList();
+  renderInspector(pageNum);
+}
+
+function stepPdfPage(delta) {
+  if (!state.currentInspectPage) return;
+  const next = state.currentInspectPage + delta;
+  if (next >= 1 && next <= state.pages.length) {
+    state.currentInspectPage = next;
+    renderInspector(next);
+  }
+}
+
+function togglePdfRender() {
+  state.showPdfCanvas = !state.showPdfCanvas;
+  if (state.currentInspectPage) renderInspector(state.currentInspectPage);
+}
+
+async function renderInspector(pageNum) {
+  const pg = state.pages[pageNum - 1];
+  if (!pg) return;
+
+  document.getElementById('inspectorPageBadge').textContent = `Seite ${pg.globalPage} / ${state.pages.length}`;
+  document.getElementById('subPageLabel').textContent = `S. ${pg.globalPage} / ${state.pages.length}`;
+  document.getElementById('btnSubPrev').disabled = pg.globalPage <= 1;
+  document.getElementById('btnSubNext').disabled = pg.globalPage >= state.pages.length;
+  document.getElementById('btnRenderPdf').disabled = state.pdfHandles.length === 0;
+  document.getElementById('btnMarkRel').disabled = false;
+  document.getElementById('btnMarkIrr').disabled = false;
+
+  const body = document.getElementById('inspectorBody');
+  const catOptions = CATEGORIES.map(c => `<option value="${c.id}" ${c.id === pg.category ? 'selected' : ''}>${c.name}</option>`).join('');
+
+  body.innerHTML = `
+    <div class="text-[11px] text-slate-400 mb-2">
+      Datei: <strong class="text-slate-200">${escapeHtml(pg.fileName)}</strong> (PDF-S. ${pg.localPage}) ${pg.leafNo ? '• Aktenblatt: <strong class="text-slate-200">' + escapeHtml(pg.leafNo) + '</strong>' : ''}
+    </div>
+
+    <div id="pdfCanvasWrap" class="${state.showPdfCanvas ? 'block' : 'hidden'} bg-slate-950 border border-slate-800 rounded-xl p-2 mb-3 overflow-auto max-h-72 text-center">
+      <canvas id="pdfCanvas" class="max-w-full h-auto mx-auto"></canvas>
+    </div>
+
+    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Extrahierter Seitentext</label>
+    <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 text-xs leading-relaxed whitespace-pre-wrap max-h-60 overflow-y-auto text-slate-200 mb-3">${pg.text ? highlightText(pg.text, state.searchQuery) : '<span class="text-amber-400">[Keine Textebene vorhanden — reiner Bild-Scan. Nutzen Sie „Original-Scan“ oben (bei geladener PDF-Datei).]</span>'}</div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-3">
+      <div>
+        <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Dokumentklasse</label>
+        <select onchange="updatePageMeta(${pg.globalPage}, 'category', this.value)" class="w-full bg-slate-950 border border-slate-700 text-slate-100 text-xs px-2.5 py-1.5 rounded-lg focus:outline-none focus:border-sky-500">${catOptions}</select>
+      </div>
+      <div>
+        <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Datum (TT.MM.JJJJ)</label>
+        <input type="text" value="${escapeHtml(pg.dateStr)}" placeholder="z. B. 14.08.2025" onchange="updatePageDate(${pg.globalPage}, this.value)" class="w-full bg-slate-950 border border-slate-700 text-slate-100 text-xs px-2.5 py-1.5 rounded-lg focus:outline-none focus:border-sky-500">
+      </div>
+    </div>
+
+    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Sachverständigen-Vermerk / Befund-Zusammenfassung (für Export)</label>
+    <textarea placeholder="Kernaussage für das Gutachten festhalten (z. B. Verordnungsdatum, Funktionsdefizit, MD-Argumentation)..." oninput="updatePageMeta(${pg.globalPage}, 'note', this.value)" class="w-full bg-slate-950 border border-slate-700 text-slate-100 text-xs p-2.5 rounded-xl min-h-[85px] focus:outline-none focus:border-sky-500">${escapeHtml(pg.note)}</textarea>
+  `;
+
+  if (state.showPdfCanvas && state.pdfHandles[pg.pdfDocIndex]) {
+    const pdfDoc = state.pdfHandles[pg.pdfDocIndex].pdf;
+    const pdfPage = await pdfDoc.getPage(pg.localPage);
+    const viewport = pdfPage.getViewport({ scale: 1.35 });
+    const canvas = document.getElementById('pdfCanvas');
+    const ctx = canvas.getContext('2d');
+    canvas.height = viewport.height;
+    canvas.width = viewport.width;
+    await pdfPage.render({ canvasContext: ctx, viewport }).promise;
+  }
+}
+
+function updatePageMeta(pageNum, field, val) {
+  const pg = state.pages[pageNum - 1];
+  pg[field] = val;
+  syncDocFromPage(pageNum);
+  updateStatsAndSidebar();
+  renderCenterList();
+}
+
+function updatePageDate(pageNum, val) {
+  const pg = state.pages[pageNum - 1];
+  pg.dateStr = val.trim();
+  const m = pg.dateStr.match(/^(\d{2})\.(\d{2})\.(\d{4})$/);
+  pg.dateSort = m ? `${m[3]}-${m[2]}-${m[1]}` : '9999-99-99';
+  syncDocFromPage(pageNum);
+  renderCenterList();
+}
+
+function syncDocFromPage(pageNum) {
+  for (const d of state.docs) {
+    if (pageNum >= d.startPage && pageNum <= d.endPage) {
+      if (pageNum === d.startPage) {
+        d.category = state.pages[pageNum - 1].category;
+        if (state.pages[pageNum - 1].dateStr) {
+          d.dateStr = state.pages[pageNum - 1].dateStr;
+          d.dateSort = state.pages[pageNum - 1].dateSort;
+        }
+      }
+      finalizeDoc(d);
+      break;
+    }
+  }
+}
+
+function toggleRelevant() {
+  if (!state.currentInspectPage) return;
+  const pg = state.pages[state.currentInspectPage - 1];
+  pg.status = pg.status === 'RELEVANT' ? 'UNCHECKED' : 'RELEVANT';
+  syncDocFromPage(pg.globalPage);
+  updateStatsAndSidebar();
+  renderCenterList();
+  showToast(pg.status === 'RELEVANT' ? `Seite ${pg.globalPage} als gutachtenrelevant (★) markiert.` : `Markierung für Seite ${pg.globalPage} aufgehoben.`, '★');
+}
+
+function toggleIrrelevant() {
+  if (!state.currentInspectPage) return;
+  const pg = state.pages[state.currentInspectPage - 1];
+  pg.status = pg.status === 'IRRELEVANT' ? 'UNCHECKED' : 'IRRELEVANT';
+  syncDocFromPage(pg.globalPage);
+  updateStatsAndSidebar();
+  renderCenterList();
+}
+
+function enableExports() {
+  document.getElementById('btnSaveJson').disabled = false;
+  document.getElementById('btnExportXlsx').disabled = false;
+  document.getElementById('btnExportDoc').disabled = false;
+}
+
+// Save & Load JSON Project State
+function saveProjectJSON() {
+  const payload = {
+    version: '1.0',
+    savedAt: new Date().toISOString(),
+    meta: {
+      az: document.getElementById('metaAz').value,
+      court: document.getElementById('metaCourt').value,
+      party: document.getElementById('metaParty').value
+    },
+    pages: state.pages,
+    docs: state.docs
+  };
+  const blob = new Blob([JSON.stringify(payload)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `SG_Aktenauszug_${(payload.meta.az || 'Projekt').replace(/[^a-zA-Z0-9_-]/g, '_')}.json`;
+  a.click();
+  showToast('Projektstand als JSON-Datei gespeichert.', '💾');
+}
+
+function loadProjectJSON(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    try {
+      const data = JSON.parse(ev.target.result);
+      state.pages = data.pages || [];
+      state.docs = data.docs || [];
+      state.pdfHandles = [];
+      state.showPdfCanvas = false;
+      if (data.meta) {
+        document.getElementById('metaAz').value = data.meta.az || '';
+        document.getElementById('metaCourt').value = data.meta.court || '';
+        document.getElementById('metaParty').value = data.meta.party || '';
+      }
+      enableExports();
+      updateStatsAndSidebar();
+      applyFilters();
+      showToast(`Projekt mit ${state.pages.length} Seiten erfolgreich geladen.`, '📥');
+    } catch (err) {
+      showToast('Ungültige Projektdatei.', '❌');
+    }
+  };
+  reader.readAsText(file);
+}
+
+// Download Standalone HTML File
+function downloadStandaloneApp() {
+  const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+  const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'sg_aktensichter_pro.html';
+  a.click();
+  showToast('Eigenständige App-Datei (sg_aktensichter_pro.html) heruntergeladen.', '⬇️');
+}
+
+// Excel Export (SheetJS)
+function exportExcel() {
+  if (!window.XLSX) {
+    showToast('Excel-Bibliothek wird noch geladen – bitte kurz warten.', '⏳');
+    return;
+  }
+  const wb = XLSX.utils.book_new();
+  const az = document.getElementById('metaAz').value || 'o.Az.';
+
+  const docRows = state.docs.map(d => {
+    const catName = (CATEGORIES.find(c => c.id === d.category) || {}).name || d.category;
+    return {
+      'Dok-Nr.': d.docIndex,
+      'Datum': d.dateStr || '',
+      'Aktenseiten': d.startPage === d.endPage ? `S. ${d.startPage}` : `S. ${d.startPage}–${d.endPage}`,
+      'Seitenanzahl': d.pageNumbers.length,
+      'Aktenblatt': d.leafStart || '',
+      'Dokumentklasse': catName,
+      'Titel / Betreff': d.title,
+      'Relevanz': d.status === 'RELEVANT' ? 'JA (Gutachtenrelevant)' : (d.status === 'IRRELEVANT' ? 'Ausgeblendet' : 'Offen'),
+      'Sachverständigen-Vermerk': d.note || ''
+    };
+  });
+
+  const relPageRows = state.pages.filter(p => p.status === 'RELEVANT' || p.note).map(p => {
+    const catName = (CATEGORIES.find(c => c.id === p.category) || {}).name || p.category;
+    return {
+      'Aktenseite': p.globalPage,
+      'Aktenblatt': p.leafNo || '',
+      'Datum': p.dateStr || '',
+      'Klasse': catName,
+      'Vermerk / Auswertung': p.note || '',
+      'Textauszug': p.rawText.slice(0, 500)
+    };
+  });
+
+  const ws1 = XLSX.utils.json_to_sheet(docRows);
+  const ws2 = XLSX.utils.json_to_sheet(relPageRows.length ? relPageRows : [{ Info: 'Noch keine Einzelseiten als gutachtenrelevant markiert.' }]);
+  XLSX.utils.book_append_sheet(wb, ws1, 'Aktenverzeichnis_Gesamt');
+  XLSX.utils.book_append_sheet(wb, ws2, 'Gutachtenrelevante_Stellen');
+  XLSX.writeFile(wb, `Aktenauszug_${az.replace(/[^a-zA-Z0-9_-]/g, '_')}.xlsx`);
+  showToast('Excel-Aktenauszug (.xlsx) mit 2 Tabellenblättern erstellt.', '📊');
+}
+
+// Word-compatible HTML Export (.doc)
+function exportWordHtml() {
+  const az = document.getElementById('metaAz').value || 'o.Az.';
+  const court = document.getElementById('metaCourt').value || 'Sozialgericht';
+  const party = document.getElementById('metaParty').value || '';
+
+  const items = state.docs.filter(d => d.status !== 'IRRELEVANT').sort((a, b) => a.dateSort.localeCompare(b.dateSort));
+  const rowsHtml = items.map(d => {
+    const catName = (CATEGORIES.find(c => c.id === d.category) || {}).name || d.category;
+    const pSpan = d.startPage === d.endPage ? `S. ${d.startPage}` : `S. ${d.startPage}–${d.endPage}`;
+    return `<tr>
+      <td>${escapeHtml(d.dateStr || 'o.D.')}</td>
+      <td>${pSpan}${d.leafStart ? '<br>Bl. ' + escapeHtml(d.leafStart) : ''}</td>
+      <td>${escapeHtml(catName)}</td>
+      <td><strong>${escapeHtml(d.title)}</strong>${d.note ? '<br><em>SV-Vermerk: ' + escapeHtml(d.note) + '</em>' : ''}</td>
+    </tr>`;
+  }).join('');
+
+  const docHtml = `<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+  <head><meta charset='utf-8'><title>Aktenauszug ${escapeHtml(az)}</title>
+  <style>body{font-family:Arial,sans-serif;font-size:10pt;} table{border-collapse:collapse;width:100%;} th,td{border:1px solid #666;padding:6px;vertical-align:top;text-align:left;} th{background:#e2e8f0;}</style>
+  </head><body>
+  <h2>Chronologischer Aktenauszug (Anlage zum Sachverständigengutachten)</h2>
+  <p><strong>Gericht:</strong> ${escapeHtml(court)} &nbsp;|&nbsp; <strong>Aktenzeichen:</strong> ${escapeHtml(az)} &nbsp;|&nbsp; <strong>Beteiligte:</strong> ${escapeHtml(party)}</p>
+  <table><thead><tr><th style="width:13%">Datum</th><th style="width:14%">Aktenseite</th><th style="width:20%">Kategorie</th><th>Inhalt / Sachverständigen-Auswertung</th></tr></thead>
+  <tbody>${rowsHtml}</tbody></table></body></html>`;
+
+  const blob = new Blob(['\ufeff', docHtml], { type: 'application/msword' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `Chronologischer_Aktenauszug_${az.replace(/[^a-zA-Z0-9_-]/g, '_')}.doc`;
+  a.click();
+  showToast('Gutachten-Anlage (.doc) heruntergeladen.', '📄');
+}
+
+// Realistic Social Court Demo Case
+function loadDemoCase() {
+  document.getElementById('metaAz').value = 'S 14 KR 218/25';
+  document.getElementById('metaCourt').value = 'Sozialgericht Aurich';
+  document.getElementById('metaParty').value = 'Mustermann ./. Gesetzliche Krankenkasse';
+  state.pdfHandles = [];
+  state.showPdfCanvas = false;
+
+  const samples = [
+    { cat: 'BEWEIS', date: '12.01.2026', leaf: '1', text: 'Sozialgericht Aurich\nBeweisbeschluss vom 12.01.2026\nIn dem Rechtsstreit wird Beweis erhoben durch Einholung eines schriftlichen orthopädietechnischen Sachverständigengutachtens zu den Beweisfragen 1 bis 4 (Versorgung mit mikroprozessorgesteuerter Beinorthese C-Brace / KAFO).' },
+    { cat: 'SCHRIFTSATZ', date: '18.09.2025', leaf: '14', text: 'Rechtsanwälte Dr. Beispiel & Partner\nKlagebegründung vom 18.09.2025\nDer Kläger begehrt die Versorgung mit einer mikroprozessorgesteuerten Knie-Knöchel-Fuß-Orthese (KAFO) zum Ausgleich der ausgeprägten Quadrizepsparese nach Läsion des N. femoralis.' },
+    { cat: 'MEDIZIN', date: '04.03.2025', leaf: '42', text: 'Klinik für Neurologie und Rehabilitation\nEntlassungsbericht vom 04.03.2025\nDiagnose: Hochgradige Parese des M. quadriceps femoris rechts (Kraftgrad 1/5 nach Janda), rezidivierende Sturzereignisse bei ungesicherter Standphase.' },
+    { cat: 'HILFSMITTEL', date: '15.04.2025', leaf: '67', text: 'Sanitätshaus & Orthopädietechnik GmbH\nKostenvoranschlag und Erprobungsbericht vom 15.04.2025\nVerordnung Muster 16 liegt vor. Während der 14-tägigen Erprobung der mikroprozessorgesteuerten KAFO zeigte sich ein flüssiges Gangbild auch auf unebenem Untergrund und Treppenabwärtsgehen im Wechselschritt.' },
+    { cat: 'MDK', date: '22.05.2025', leaf: '89', text: 'Medizinischer Dienst (MD)\nSozialmedizinische Stellungnahme vom 22.05.2025\nAus sozialmedizinischer Sicht ist eine konventionelle gesperrte Rahmenorthese ausreichend, um die Gehfähigkeit im Nahbereich sicherzustellen. Ein wesentlicher Gebrauchsvorteil im Alltag sei nicht belegt.' },
+    { cat: 'BESCHEID', date: '14.08.2025', leaf: '112', text: 'Widerspruchsausschuss der Beklagten\nWiderspruchsbescheid vom 14.08.2025\nDer Widerspruch gegen den Ablehnungsbescheid vom 02.06.2025 wird als unbegründet zurückgewiesen. Bezugnahme auf das Gutachten des Medizinischen Dienstes.' }
+  ];
+
+  state.pages = samples.map((s, idx) => {
+    const m = s.date.split('.');
+    return {
+      globalPage: idx + 1,
+      fileName: 'Demo_Sozialgerichtsakte_Gesamt.pdf',
+      localPage: idx + 1,
+      pdfDocIndex: 0,
+      text: s.text,
+      rawText: s.text.replace(/\n/g, ' '),
+      charCount: s.text.length,
+      isScan: false,
+      dateStr: s.date,
+      dateSort: `${m[2]}-${m[1]}-${m[0]}`,
+      leafNo: s.leaf,
+      category: s.cat,
+      status: idx === 0 || idx === 3 ? 'RELEVANT' : 'UNCHECKED',
+      note: idx === 3 ? 'Erprobungsprotokoll belegt Wechselschritt-Treppenabstieg & Sturzreduktion.' : ''
+    };
+  });
+
+  buildLogicalDocuments();
+  enableExports();
+  updateStatsAndSidebar();
+  applyFilters();
+  selectItem('DOC_1', 1);
+  showToast('Demo-Sozialgerichtsakte geladen – alle Funktionen sind sofort aktiv.', '🧪');
+}
+
+function escapeHtml(str) {
+  return String(str || '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+}
+
+function highlightText(str, q) {
+  const safe = escapeHtml(str);
+  if (!q || q.length < 2) return safe;
+  const escQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return safe.replace(new RegExp(`(${escQ})`, 'gi'), '<mark>$1</mark>');
+}
+</script>
+
+</body></html>
